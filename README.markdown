@@ -19,7 +19,6 @@ A fun and engaging memory card matching game built to challenge and entertain pl
 3. Open `index.html` in a web browser to play the game.
 
 ## Preview
-Insert a screenshot or GIF of the game in action below:
 
 ![Memory Card Game Preview](./images/preview.png)
 
